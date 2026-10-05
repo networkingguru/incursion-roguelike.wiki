@@ -1,0 +1,35 @@
+# Priest
+
+&nbsp;<b>HitDie:&nbsp;</b>d8&nbsp;&nbsp;<b>Mana:</b>&nbsp;d12&nbsp;&nbsp;<b>Skills:</b>&nbsp;4&nbsp;<b>Saves:</b>&nbsp;<b>F</b>r<b>W</b>&nbsp;<b>Defense:&nbsp;</b>1/4<br>
+&nbsp;<b>+toHit: </b>Archery <b>50%</b>, Brawl <b>75%</b>, Melee <b>75%</b>, Thrown <b>75%</b><br>
+&nbsp;<br>
+&nbsp;&nbsp;The servants of the gods are as many and varied as the gods themselves, each deticated heart and soul to the ethos of his patron. Yet the adventuring priest is not a casual minister or greedy cleric, but a holy warrior and sacred theurgist rolled into one package. Working closely with the (far rarer) paladins, priests do the will of their diety by pushing forth civilization and carrying the Word into the deepest night to bright light from darkness. Adventuring priests often consider themselves to be the special foes of undead, whom they hunt relentlessly; less benevolant priests extend this attitude to witches as well. <br>
+&nbsp;&nbsp;The priest casts divine spells, which focus on empowerment, healing, divination, protection and the support of the group more than on direct power. He gains access to domains that allow him extra themed spells and special powers in line with his god's portfolio -- a harvest-priest is quite different from a battle- priest. Priests are also competant warriors -- not as skilled as the militant classes, but above the likes of mages, bards or rogues. <br>
+
+<b>CLASS SKILLS</b><br>
+&nbsp;&nbsp;&nbsp;The class skills of the priest are Appraise, Concentration, Craft, Diplomacy, Healing, Metamagic, Seneschal, Spellcraft, and Theology. Priest characters may also receive certain bonus class skills, if their god offers them one or more Domains that grant such. <br>
+
+<b>CLASS FEATURES</b><br>
+&nbsp;&nbsp;&nbsp;All the following are class features of the priest.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Proficiencies -- Priests are proficient with simple weapons, impact weapons, flails and light or medium armour. Each priest is also proficient with the one specific weapon that is a chosen weapon of his diety.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Spellcasting -- Priests cast divine spells from the priest spell list, which focuses on healing, divination, protection and the augmentation of combat ability. They receive one spellcasting level for every class level, and learn spells simply by praying -- priests have no need for spellbooks. A priest must wear or hold his holy symbol in order to deploy divine power (including casting spells and turning); a symbol carried in the pack does not count.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Domains -- Every god has a portfolio, a sphere of influence over which he has authority. This protectorate is described in game terms by two Domains that the diety grants to his priests. Each Domain gives a priest a special granted power, as well as nine spells, one of each spell level. As soon as the priest reaches the class level to be able to cast a certain level of spell, she may spend spell slots to learn the two spells of the appropriate level from her god's Domains. Priests gain one extra spell slot per known spell level and this extra spell slot is typically used to learn a domain spell.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Turn Undead -- By channeling positive energy and holy eminations, a priest can rattle, terrify, wound or even annihilate undead creatures. Turning undead costs the priest three fatigue points, and may have a variety of baneful effects on all nearby undead, based on the level of the priest in contrast with the power of the undead he is trying to affect.<br>
+&nbsp;&nbsp;&nbsp;Evil priests rebuke or command undead, not turn them, but all player character priests in this release of Incursion are assumed to be good or neutral aligned -- even if they worship and evil god. Priest and paladin levels stack together for the purposes of turning undead.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Starting Benefits -- Priests start with a mace, their diety's chosen weapon, potions of healing and vials of holy water. All priest starting weapons are blessed. <br>
+
+<b>THE PRIEST&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Spells Known</b><br>
+<b>&nbsp;&nbsp;Level&nbsp;Def&nbsp;Fort&nbsp;Refl&nbsp;Will&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;7</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;1+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;2+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;2+3&nbsp;1+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;3+3&nbsp;2+3&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;3+3&nbsp;2+3&nbsp;1+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;4+3&nbsp;3+3&nbsp;2+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;5+3&nbsp;4+3&nbsp;3+3&nbsp;1+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;6+3&nbsp;5+3&nbsp;3+3&nbsp;2+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;6+3&nbsp;6+3&nbsp;3+3&nbsp;3+3&nbsp;1+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+7&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+7&nbsp;&nbsp;7+3&nbsp;6+3&nbsp;4+3&nbsp;3+3&nbsp;2+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;11&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+7&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+7&nbsp;&nbsp;7+3&nbsp;7+3&nbsp;5+3&nbsp;4+3&nbsp;3+3&nbsp;&nbsp;-&nbsp;&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;&nbsp;12&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+8&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;+8&nbsp;&nbsp;7+3&nbsp;7+3&nbsp;5+3&nbsp;4+3&nbsp;4+3&nbsp;1+3&nbsp;&nbsp;-<br>
+&nbsp;&nbsp;&nbsp;(Note that priests do receive 8th and 9th level spells at the same rate mages do, along with three bonus 8th and three bonus 9th level spells -- there just isn't room to show this on the chart.)<br>

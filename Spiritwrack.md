@@ -1,0 +1,7 @@
+# Spiritwrack
+
+<b>Spiritwrack</b> (Abjuration/Weavecraft) \[Mind-Affecting\]<br>
+Level: Mage <b>1</b>, Alienist <b>1</b>, Blackguard <b>1</b><br>
+Will negates. Mana: <b>3</b>. Base Success: <b>90%</b>.<br>
+&nbsp;&nbsp;By casting this spell, a mage creates an intense dissonance between the fabric of the material plane and those nearby it, injuring and driving back creatures that reach into the Prime Material from other planes of existance. Incorporeal creatures (whether their existance overlaps into the astral, ethereal or negative energy planes) suffer 1d8 points of damage per caster level, material creatures native to the Outer Planes, astral or ethereal suffer 1d6 points of damage per caster level and creatures native to the elemental planes suffer 1d4 points of damage per caster level. The spell affects a 30 foot burst, and all damage is scaled after 9th level. A Will saving throw negates the damage completely, but failure also leaves the victim in a state of psychic shock causing a -4 circumstance penalty.<br>
+&nbsp;&nbsp;&nbsp;Since the Spiritwrack effect is essentially an attack made of pure will, if an affected creature makes the Will saving throw and has a Wisdom score of 15 or higher, it may attempt to reflect the wave of torment back at the caster, making him subject to the damage from his own spell. This requires that the creature beat the caste in a contest of wills -- an opposed Concentration check.

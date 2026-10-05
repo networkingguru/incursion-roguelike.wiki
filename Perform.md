@@ -1,0 +1,11 @@
+# Perform
+
+<b>(Passive) CHA</b><br>
+<b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Elves, Bards, Rogues, Earthsingers, Shadowdancers.<br>
+<b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Perform skill has the following uses:<br>
+&nbsp;&nbsp;&nbsp;<b>\* Bardic Music (Passive):</b> The Perform skill determines several factors related to bardic music, including range and the DC of saving throws. As such, it is a centrally important skill for bards who intend to make effective use of this class feature.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Stage Performance (Active, </b>Unimplemented<b>):</b> Characters with the Perform skill can enter different taverns and hold performances, gaining gold from the managers and appreuciative audience. Initiaally, this can be quite lucrative relative to a character of any level, but performing for cash remains valuable only so long as the performer is a novelty in the area. A performer can perform only once per night per locale, and every additional performance in the same locale ever turns in only half of what the last performance at that locale did.<br>
+&nbsp;&nbsp;&nbsp;Obviously, then, characters with a high Perform skill have a strong motive to travel from city to city in order to maximize the financial rewards this skill can bring them.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Recruit Allies (Passive):</b> The Perform skill aids in the recruitment of party members (as described under Diplomacy) -- by telling enthralling tales of her heroic exploits, a character with the Perform skill makes joining her party seem a much more attractive proposition. In game terms, 1/3rd of the character's Perform skill rating is added to the Diplomacy check to enlist a new party member, provided that the player character has Perform as a class skill.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Prerequisites (Passive):</b> Several prestige classes, notably the shadowdancer and twilight huntsman, depend on Perform as a prerequisite for entry.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Train Charisma (Passive):</b> A central element of any performer's repitoire is simple flair, and learning various performance arts brings out one's flamboyant, extroverted side by the very nature of the work. In game terms, the Perform skill trains Charisma in exactly the same way as the Athletics skill is used to train the physical Ability scores.
