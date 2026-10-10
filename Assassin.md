@@ -27,7 +27,7 @@
 
 <b>SPELL LIST</b><br>
 &nbsp;<b>&nbsp;&nbsp;1st level -- </b>change self, convulsion, expeditious retreat, magic weapon, obscurement, passwall, read magic, shield, sleep, spider climb, true strike, ventriloquism.<br>
-&nbsp;<b>&nbsp;&nbsp;2nd level -- </b>bladethirst, choke, ESP, globe of shadow, hypnotic pattern, infravision, invisibility, levitation, pass without trace, rope trick, web.<br>
+&nbsp;<b>&nbsp;&nbsp;2nd level -- </b>bladethirst, choke, ESP, globe of shadow, hypnotic pattern, darkvision, invisibility, levitation, pass without trace, rope trick, web.<br>
 &nbsp;<b>&nbsp;&nbsp;3rd level -- </b>animate shadows, blink, clairvoyance, deeper darkness, deep slumber, displacement, gaseous form, greater magic weapon, illusory stance, nondetection.<br>
 &nbsp;<b>&nbsp;&nbsp;4th level -- </b>enervation, free action, improved invisibility, phantasmal killer, premonition, track monster.<br>
 &nbsp;<b>&nbsp;&nbsp;5th level -- </b>cloudkill, dream, lower resistance, misdirection, power word: stop, telekinesis, wizard sight.<br>

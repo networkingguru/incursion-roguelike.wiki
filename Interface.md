@@ -341,7 +341,7 @@ When this option is active, the contents of containers are listed in the invento
 &nbsp;&nbsp;Player: Only animations for the player's attacks and actions are shown. Monsters' missiles and spells are not animated.<br>
 
 <b>Show Perception Modes</b><br>
-&nbsp;&nbsp;When this option is active and a creature is examined with the 'l'ookcommand, a description of how the created is perceived (e.g., sight, infravision, detection, ESP) will be given.<br>
+&nbsp;&nbsp;When this option is active and a creature is examined with the 'l'ookcommand, a description of how the created is perceived (e.g., sight, darkvision, detection, ESP) will be given.<br>
 
 <b>Terse Blessed/Cursed Info</b><br>
 &nbsp;&nbsp;When this option is active, common item qualifiers will be abbreviated to save space. Blessed ('b'), cursed ('c'), uncursed (' '), unknown ('?') and ghost touch ('g') are affected.<br>

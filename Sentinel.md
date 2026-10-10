@@ -21,7 +21,7 @@
 &nbsp;&nbsp;&nbsp;\*&nbsp;1st Level: Superior Senses -- The sentinel gains a +2 insight bonus to all Spot, Search and Listen skills. The sentinel also gains a +2 save bonus against illusions.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;2nd Level: Sharp Senses -- The sentinel gains an addition +1 bonus to all Spot, Search and Listen skills. The sentinel automatically makes a Search check whenever she steps within 10 feet of a secret door that has not already been searched for. <br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;3rd Level: Detect Unnatural -- The sentinel gains the innate ability to cast <b>detect good</b> and <b>detect evil</b>.<br>
-&nbsp;&nbsp;&nbsp;\*&nbsp;3rd Level: Acute Senses -- The sentinel gains the Acute Senses feat, increasing her Sight, Shadow, Infravision and Scent Ranges by 50%.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;3rd Level: Acute Senses -- The sentinel gains the Acute Senses feat, increasing her Sight, Shadow, Darkvision and Scent Ranges by 50%.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;4th Level: Blindsight -- Using senses not available to normal adventurers, the sentinel can function in total darkness using a form of sonar that allows them to locate objects and creatures within 120 feet (12 squares). Blindsight is reduced by metallic helmets and large objects held in the hands.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;4th Level: Uncanny Dodge -- The sentinel is never caught off-guard. This ability rises by one level for every sentinel level from 4th, so a sentinel of 7th level or higher can no longer be flanked, except by a foe whose own Uncanny Dodge stands four levels above hers. Levels of this ability from sentinel and other classes stack.<br>
 &nbsp;<br>

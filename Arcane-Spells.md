@@ -136,10 +136,10 @@
 
 ## Divination TWO
 
+* [[Darkvision]]
 * [[Detect Objects]]
 * [[ESP]]
 * [[Identify]]
-* [[Infravision]]
 * [[Revealed Lore]]
 * [[See Invisibility]]
 

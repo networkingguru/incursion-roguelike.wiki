@@ -1,7 +1,7 @@
 # Night
 
 <b>NIGHT</b><br>
-&nbsp;&nbsp;<b>Granted Power:</b> You have infravision out to a range of 30 feet, or your existing infravision has its range extended by 30 feet. Starting at 5th level, you can use <b>Deeper Darkness</b> as an innate spell-like ability at will.<br>
+&nbsp;&nbsp;<b>Granted Power:</b> You have darkvision out to a range of 30 feet, or your existing darkvision has its range extended by 30 feet. Starting at 5th level, you can use <b>Deeper Darkness</b> as an innate spell-like ability at will.<br>
 <b>Offered By:</b> Aiswin, Mara, Zurvash.<br>
 <b>Night Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Sleep</b> (Enchantment/Thaumaturgy) \[Mind-Affecting\]<br>

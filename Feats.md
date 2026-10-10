@@ -305,7 +305,7 @@
 
 <b>Acute Senses</b><br>
 <b>Prerequisite:</b> Alertness.<br>
-<b>Benefit:</b> Your senses extend out beyond their normal ranges for your race. Your sight, shadow, infravision and scent ranges are increased by 50%.<br>
+<b>Benefit:</b> Your senses extend out beyond their normal ranges for your race. Your sight, shadow, darkvision and scent ranges are increased by 50%.<br>
 
 <b>Aimed Shot</b> \[Warrior\] <br>
 <b>Prerequisite:</b> Far Shot.<br>

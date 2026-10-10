@@ -382,10 +382,10 @@
 
 * [[Bladethirst]]
 * [[Choke]]
+* [[Darkvision]]
 * [[ESP]]
 * [[Globe of Shadow]]
 * [[Hypnotic Pattern]]
-* [[Infravision]]
 * [[Invisibility]]
 * [[Levitation]]
 * [[Pass without Trace]]

@@ -21,7 +21,7 @@
 &nbsp;&nbsp;&nbsp;\*&nbsp;Uncanny Dodge -- A shadowdancer has a preternatural ability to avoid harm. Levels of this ability gained from shadowdancer and other classes stack.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Hide in Plain Sight -- A shadowdancer is able to use this ability to slip away into shadows, hiding even when directly observed by other characters, at 3rd level.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Sneak Attack -- A shadowdancer gains a sneak attack just like a rogue's, starting at 3rd level and advancing every third level after that. Levels of this ability from shadowdancer, rogue, assassin and any similar class stack.<br>
-&nbsp;&nbsp;&nbsp;\*&nbsp;Infravision -- A shadowdancer gains the ability to see in the dark for 20 feet (2 squares) or has her darkvision range extended by 20 feet (2 squares) culmulatively at 2nd, 5th and 9th levels.<br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Darkvision -- A shadowdancer gains darkvision out to 20 feet (2 squares), or has her darkvision range extended by 20 feet (2 squares) culmulatively at 2nd, 5th and 9th levels.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Shadow Illusion -- A shadowdancer gains the innate ability to use <b>animate shadows</b> at 2nd level, <b>mirror image</b> at 7th level and <b>shadow monsters</b> at 10th level.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Shadow Companion -- Starting at 4th level, a shadowdancer gains the ability to summon shadows from the Demiplane of Shadows. Unlike most shadows, these creatures are not ravenous predators of life, but instead loyal and dependable allies. The shadows gain the elder template when the shadowdancer reaches level 6 and the ancient template when the shadowdancer reaches level 9.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Shadow Step -- A shadowdancer gains the innate ability to cast <b>shadow step</b> at will, starting at 4th level. This ability allows her to teleport herself short distances so long as she is in a shadowy area; the distance travelled depends upon her level as a shadowdancer.<br>
@@ -35,17 +35,17 @@
 <b>THE SHADOWDANCER</b><br>
 <b>&nbsp;&nbsp;&nbsp;Level&nbsp;&nbsp;Def&nbsp;&nbsp;Fort&nbsp;Refl&nbsp;Will&nbsp;Special Abilities</b><br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1&nbsp;&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;Evasion, Uncanny Dodge<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;Infravision (20 ft),<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+0&nbsp;&nbsp;Darkvision (20 ft),<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Shadow Illusion I<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;Hide In Plain Sight<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sneak Attack +1d6<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;4&nbsp;&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;Shadow Step, Shadow Com.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;5&nbsp;&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;+1&nbsp;&nbsp;Defensive Roll,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Infravision (40 ft)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Darkvision (40 ft)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;6&nbsp;&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;Elder Companions,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sneak Attack +2d6<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;7&nbsp;&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;Shadow Illusion II<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;8&nbsp;&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;&nbsp;+2&nbsp;&nbsp;Ancient Companions<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;9&nbsp;&nbsp;&nbsp;&nbsp;+4&nbsp;&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+6&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;Sneak Attack +3d6,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Infravision (60 ft)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Darkvision (60 ft)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10&nbsp;&nbsp;&nbsp;+5&nbsp;&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;&nbsp;+7&nbsp;&nbsp;&nbsp;+3&nbsp;&nbsp;Shadow Illusion III<br>

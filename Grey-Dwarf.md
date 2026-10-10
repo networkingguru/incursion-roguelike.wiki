@@ -12,7 +12,7 @@
 
 &nbsp;<b>GREY DWARF RACIAL TRAITS</b><br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Dwarven Focus -- Grey Dwarves lack the strength of will normally associated with dwarves, and as a result do not possess this ability.<br>
-&nbsp;&nbsp;&nbsp;\*&nbsp;Infravision -- Grey Dwarves have infravision to 120 feet (12 squares). In addition, Grey Dwarves gain a +1 racial bonus to Listen and Spot checks and a +4 racial bonus to Move Silently checks. <br>
+&nbsp;&nbsp;&nbsp;\*&nbsp;Darkvision -- Grey Dwarves have darkvision to 120 feet (12 squares). In addition, Grey Dwarves gain a +1 racial bonus to Listen and Spot checks and a +4 racial bonus to Move Silently checks. <br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Orc Slayer -- Grey Dwarves have quite a bit to worry about in the Underdark, and have not developed a culture of hatred and war with Orcs. Grey Dwarves have no racial enemies. <br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Armour Use -- Grey dwarves lack this ability.<br>
 &nbsp;&nbsp;&nbsp;\*&nbsp;Racial Weapons -- Grey Dwarves treat the battleaxe and warhammer as Simple weapons, and gain proficiency with the (normally exotic) dwarven waraxe and pickaxe if they are proficient with the Axes group.<br>
