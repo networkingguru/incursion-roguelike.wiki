@@ -270,6 +270,9 @@ When this option is active, the contents of containers are listed in the invento
 <b>Confirm Drop Equipment</b><br>
 &nbsp;&nbsp;If this option is active, you will be asked to confirm before dropping an item on the inventory screen.<br>
 
+<b>Auto-Offer Terms</b><br>
+&nbsp;&nbsp;When enabled, before attacking a fleeing enemy your character will Offer Terms to the enemy, making the same Diplomacy roll as if you had done so manually. If successful, the enemy will surrender to you and become non-hostile (giving the correct non-violent defeat XP award as well). If Offer Terms fails, the enemy will continue to flee and your character will attack it, but since terms were offered, this will not be a breach of your alignment.<br>
+
 <b>Stop Running At Corners</b><br>
 &nbsp;&nbsp;When this option is active, characters will stop running whenever a corridor they are in changes direction. With this active, a character will only ever run in the single direction he started running in.<br>
 
