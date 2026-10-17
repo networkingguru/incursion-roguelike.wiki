@@ -1,6 +1,6 @@
 # Poison Use
 
-<b>(Passive) worst</b> of <b>DEX</b> and <b>INT</b><br>
+<b>(Active) worst</b> of <b>DEX</b> and <b>INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Kobolds, Drow, Female Drow, Monks, Rogues, Assassins, Blackguards, Tattoo Mystics.<br>
 <b>&nbsp;&nbsp;Effects:</b>Poison Use gives a rogue or assassin a broad understanding of poisons and their use on the battlefield; it has the following applications:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Poison Familiarity (Passive):</b> Characters are considered to be familiar with poisons based on their rating in the Poison Use skill. Most characters cannot identify what type of poison is on a blade or in a vial when they look at such, but characters with Poison Use as a class skill can recognize any poison whose base save DC is equal to or lower than their \[Poison Use +5\].<br>

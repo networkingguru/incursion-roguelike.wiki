@@ -1,6 +1,6 @@
 # Knowledge (Magic)
 
-<b>(Passive) INT</b><br>
+<b>(Active) INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Elves, Lizardfolk, Grey Elves, Bards, Mages, Rogues, Alienists, Loremasters, Knowledge priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Knowledge (Magic) skill has the following uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Formulas (Passive):</b> The Knowledge (Magic) skill figures into the number of formulas you have available when creating certain types of magical items. When you choose the Scribe Scroll feat, you know how to scribe a number of scrolls equal to twice your rating in this skill, in addition to being able to scribe any scroll that you can cast as a spell. Similarly, if you select the Brew Potion feat, you know a number of potion formulas equal to your \[Alchemy + Knowledge (Magic)\] ratings.<br>

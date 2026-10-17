@@ -90,7 +90,7 @@
 &nbsp;&nbsp;&nbsp;<b>\* Influence Animals (Passive):</b> This skill allows you to communicate with animals and magical beasts. You can pacify angry animals, making them nonhostile. You can cow angry animals, making them afraid of you. You can soothe allied animals, removing sleep and fear. Finally, you can befriend nonhostile animals, turning them into temporary party members. The DC for an Animal Empty skill check is 15 + the challenge rating of the animal.<br>
 
 <b>Appraise</b><br>
-<b>(Active) </b>\[Familiar\] <b>WIS</b><br>
+<b>(Passive) </b>\[Familiar\] <b>WIS</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Drow, Halflings, Female Drow, Stoutheart Halflings, Bards, Druids, Mages, Monks, Paladins, Rogues, Warriors, Assassins, Loremasters, Sentinels, Tattoo Mystics, Twilight Huntsmen, Community priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Appraise skill has the following Passive uses. All represent new information that shows up in the window when you examine a monster:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Discern Hiding Awareness (Passive):</b> When you are Hiding in Shadows and you examine a creature, the game will tell you if that creature is aware or unaware of your presence if your \[Appraise - 4\] is equal to or higher than the subject's Bluff. Otherwise, you do not receive any indication.<br>
@@ -333,7 +333,7 @@
 
 <b>Intuition</b><br>
 <b>(Passive) WIS</b><br>
-<b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Halflings, Lizardfolk, Grey Elves, Stoutheart Halflings, Barbarians, Mages, Priests, Rangers, Rogues, Warriors, Assassins, Loremasters.<br>
+<b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Halflings, Lizardfolk, Grey Elves, Stoutheart Halflings, Barbarians, Bards, Mages, Priests, Rangers, Rogues, Warriors, Assassins, Loremasters.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Intuition skill has the following use:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Item Hunches (Passive):</b>This skill allows you to gain special feelings about items picked up in the dungeon, telling you if they are good, bad or neutral. Obviously, this is a valuable skill to single-classed rogues and warriors who lack divination magics or Clairsentient arts. Normally, a character must have possessed an item for at least a day to gain this kind of hunch about it, and the Intuition check will be made immediately after the character rests a full night. However, there is a Character Generation Option that allows intuition to take place when an item is first perceived; by default, this option applies only to weapons and armour.<br>
 &nbsp;&nbsp;&nbsp;The Intuition check is a standard skill check with staggered results. If the result exceeds DC 5, the character learns whether items are magical or not. If the result exceeds DC 10, the character will learn which schools of magic the item is related to. With a check result of DC 15 or higher, cursed or blessed items can be discerned from normal items.<br>
@@ -362,7 +362,7 @@
 &nbsp;&nbsp;&nbsp;<b>\* Identify Monsters (Passive):</b> The Knowledge (Infernal) skill can be used to identify demons and devils, as described under Appraise.<br>
 
 <b>Knowledge (Magic)</b><br>
-<b>(Passive) INT</b><br>
+<b>(Active) INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Elves, Lizardfolk, Grey Elves, Bards, Mages, Rogues, Alienists, Loremasters, Knowledge priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Knowledge (Magic) skill has the following uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Formulas (Passive):</b> The Knowledge (Magic) skill figures into the number of formulas you have available when creating certain types of magical items. When you choose the Scribe Scroll feat, you know how to scribe a number of scrolls equal to twice your rating in this skill, in addition to being able to scribe any scroll that you can cast as a spell. Similarly, if you select the Brew Potion feat, you know a number of potion formulas equal to your \[Alchemy + Knowledge (Magic)\] ratings.<br>
@@ -423,7 +423,7 @@
 &nbsp;&nbsp;&nbsp;<b>\* Identify Monsters (Passive):</b> The Knowledge (Undead) skill can be used to identify all undead, as described under Appraise.<br>
 
 <b>Listen</b><br>
-<b>(Passive) WIS</b><br>
+<b>(Active) WIS</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Elves, Deep Gnomes, Wood Elves, Barbarians, Bards, Monks, Rangers, Rogues, Assassins, Earthsingers, Master Archers, Sentinels, Shadowdancers, Tattoo Mystics, Underdark Warriors, Guardian priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Listen skill has the following uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Hear Hiding Creatures (Passive):</b> The Listen skill can reveal the presence of hiding creatures with an opposed test against the hidden creature's Move Silently skill, as described under Move Silently.<br>
@@ -447,7 +447,7 @@
 &nbsp;<br>
 
 <b>Mining</b><br>
-<b>(Passive) worst</b> of <b>WIS</b> and <b>STR</b><br>
+<b>(Active) worst</b> of <b>WIS</b> and <b>STR</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Kobolds, Gnomes, Dwarves, Deep Gnomes, Grey Dwarves, Earthsingers.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Mining skill has these uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Discern Value (Passive):</b> In addition to actual mining, the Mining skill allows you to discern the location of deposits of diamonds, gold, gemstones and valuable magical metals such as adamant, orichalcum or mithril -- your character is able to perceive where these deposits lie by analyzing the composition and formations of the stone around her. This perception is automatic and reaches out to a range of 1/2 your Mining skill rating in squares; this range is extended by 3 squares for characters with the Stonework Sense ability. These deposits appear on screen as rock glyphs, usually isolated islands in the middle of solid stone, that are coloured differently than the normal rock that composes the dungeon -- bright white for diamonds, silver or mithril, yellow for gold, various bright colours for gemstones, dark grey for adamant, etc.<br>
@@ -491,7 +491,7 @@
 &nbsp;&nbsp;&nbsp;Only Small or smaller weapons can be caught in this manner. If the character has \[???\], he can immediately throw the caught weapon at any target of his choice as an attack of opportunity.<br>
 
 <b>Poison Use</b><br>
-<b>(Passive) worst</b> of <b>DEX</b> and <b>INT</b><br>
+<b>(Active) worst</b> of <b>DEX</b> and <b>INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Kobolds, Drow, Female Drow, Monks, Rogues, Assassins, Blackguards, Tattoo Mystics.<br>
 <b>&nbsp;&nbsp;Effects:</b>Poison Use gives a rogue or assassin a broad understanding of poisons and their use on the battlefield; it has the following applications:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Poison Familiarity (Passive):</b> Characters are considered to be familiar with poisons based on their rating in the Poison Use skill. Most characters cannot identify what type of poison is on a blade or in a vial when they look at such, but characters with Poison Use as a class skill can recognize any poison whose base save DC is equal to or lower than their \[Poison Use +5\].<br>
@@ -527,7 +527,8 @@
 <b>(NOT IMPLEMENTED!) (Passive) INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Paladins, Priests, Warriors, Loremasters.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Seneschal skill has the following uses:<br>
-&nbsp;&nbsp;&nbsp;<b>\* Claim Keep (Active, </b>Unimplemented<b>):</b> The Seneschal skill covers courtly etiquette, medieval finance and moneylending and general lordly competence. In game terms, it allows a character to own property and manage it competrntly, building and maintaining a keep or fortress somewhere on the overland map should she complete a quest that would award her with such. In addition to providing her with a safe place to keep items she doesn't carry with her, such a locale would provide the character with a steady income of gold based on her Seneschal rating as time passes, and allow her to attract greater numbers of troops to her banner over time.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Steward of Followers (Passive):</b> Intelligent creatures who follow you grow stronger through their own fighting. Each follower keeps a tally of the foes it slays itself; a foe near the follower's own strength counts fully, a much weaker one counts for very little. When the tally is large enough, the follower advances one rank, from skilled through experienced, veteran, elite, master and paragon to legendary, gaining hit points, accuracy, speed and every attribute. No follower can advance to a challenge rating above your Seneschal rating, and an advance must also fit the strength of the party you can lead. A follower that cannot yet advance keeps its tally, and advances when it next kills or when you next gain a level. Animals, mindless creatures, dragons and followers bound by magic never advance this way.<br>
+&nbsp;&nbsp;&nbsp;<b>\* Claim Keep (Active, </b>Unimplemented<b>):</b> The Seneschal skill covers courtly etiquette, medieval finance and moneylending and general lordly competence. In game terms, it allows a character to own property and manage it competently, building and maintaining a keep or fortress somewhere on the overland map should she complete a quest that would award her with such. In addition to providing her with a safe place to keep items she doesn't carry with her, such a locale would provide the character with a steady income of gold based on her Seneschal rating as time passes, and allow her to attract greater numbers of troops to her banner over time.<br>
 
 <b>Spellcraft</b><br>
 <b>(Passive) INT</b><br>

@@ -1,6 +1,6 @@
 # Appraise
 
-<b>(Active) </b>\[Familiar\] <b>WIS</b><br>
+<b>(Passive) </b>\[Familiar\] <b>WIS</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Drow, Halflings, Female Drow, Stoutheart Halflings, Bards, Druids, Mages, Monks, Paladins, Rogues, Warriors, Assassins, Loremasters, Sentinels, Tattoo Mystics, Twilight Huntsmen, Community priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Appraise skill has the following Passive uses. All represent new information that shows up in the window when you examine a monster:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Discern Hiding Awareness (Passive):</b> When you are Hiding in Shadows and you examine a creature, the game will tell you if that creature is aware or unaware of your presence if your \[Appraise - 4\] is equal to or higher than the subject's Bluff. Otherwise, you do not receive any indication.<br>

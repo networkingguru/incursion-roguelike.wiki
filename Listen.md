@@ -1,6 +1,6 @@
 # Listen
 
-<b>(Passive) WIS</b><br>
+<b>(Active) WIS</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Elves, Deep Gnomes, Wood Elves, Barbarians, Bards, Monks, Rangers, Rogues, Assassins, Earthsingers, Master Archers, Sentinels, Shadowdancers, Tattoo Mystics, Underdark Warriors, Guardian priests.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Listen skill has the following uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Hear Hiding Creatures (Passive):</b> The Listen skill can reveal the presence of hiding creatures with an opposed test against the hidden creature's Move Silently skill, as described under Move Silently.<br>

@@ -1,6 +1,6 @@
 # Mining
 
-<b>(Passive) worst</b> of <b>WIS</b> and <b>STR</b><br>
+<b>(Active) worst</b> of <b>WIS</b> and <b>STR</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Kobolds, Gnomes, Dwarves, Deep Gnomes, Grey Dwarves, Earthsingers.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Mining skill has these uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Discern Value (Passive):</b> In addition to actual mining, the Mining skill allows you to discern the location of deposits of diamonds, gold, gemstones and valuable magical metals such as adamant, orichalcum or mithril -- your character is able to perceive where these deposits lie by analyzing the composition and formations of the stone around her. This perception is automatic and reaches out to a range of 1/2 your Mining skill rating in squares; this range is extended by 3 squares for characters with the Stonework Sense ability. These deposits appear on screen as rock glyphs, usually isolated islands in the middle of solid stone, that are coloured differently than the normal rock that composes the dungeon -- bright white for diamonds, silver or mithril, yellow for gold, various bright colours for gemstones, dark grey for adamant, etc.<br>
