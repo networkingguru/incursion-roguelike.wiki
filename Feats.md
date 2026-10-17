@@ -60,6 +60,8 @@
 &nbsp;\* Combat Casting (Caster Level 1+)<br>
 &nbsp;\* Counterspell (Caster Level 1+)<br>
 &nbsp;\* School Focus (Caster Level 1+)<br>
+&nbsp;\* Inherent Spell (Caster Level 1+)<br>
+&nbsp;\* Lucubration (Mage 1+)<br>
 &nbsp;\* Loadbearer (Str 13+)<br>
 
 ## SHIELD FEATS
@@ -86,7 +88,6 @@
 &nbsp;\* Focus Spell<br>
 &nbsp;\* Fortify Spell<br>
 &nbsp;\* Heighten Spell<br>
-&nbsp;\* Inherent Spell<br>
 &nbsp;\* Judicious Spell<br>
 &nbsp;\* Maximize Spell<br>
 &nbsp;\* Project Spell<br>
@@ -694,8 +695,8 @@
 <b>Improved Luck</b><br>
 <b>Benefit:</b> Fortune simply smiles on you, as represented by your +1 feat bonus to Luck.<br>
 
-<b>Inherent Spell</b> \[Metamagic\] <br>
-<b>Benefit:</b> An inherent spell does not require a spellbook or holy symbol to cast, and thus has no 'material component'.<br>
+<b>Inherent Spell</b> \[Multiple\] <br>
+<b>Benefit:</b> You know one spell so well that it is always ready. When you take this feat, choose a spell you can cast from a spellbook you carry; a divine caster chooses a divine spell it can cast. You can always cast that spell. It uses no memorized-spell slot, and casting it needs no holy symbol. You can take this feat more than once, for a different spell each time.<br>
 
 <b>Instant Stand</b> \[Warrior\]<br>
 <b>Prerequisite:</b> Dodge, DEX &gt;= 13.<br>
@@ -1191,6 +1192,9 @@
 <b>Cannibalism</b> <br>
 <b>Benefit:</b> Through experimentation or hardship, you have learned to not only stomach the flesh of your own kind, but to enjoy it. This dark art has allowed you to consume the flesh of nearly any creature. You gain the Devouring ability: each time you finish eating a corpse, you can gain permanent resistances, attribute points and experience from it. Eating any sapient creature is a chaotic act unless you are an orc, kobold, lizardfolk or drow. Eating a member of your own race is also an evil act, whatever your race. Only a character who is not good can learn this feat.<br>
 
+<b>Lucubration</b> \[Multiple\] <br>
+<b>Benefit:</b> You have studied one spellbook until you know it by heart. When you take this feat, choose a spellbook you carry. From then on, you can memorize that book's spells at a full rest without the book. You can take this feat a number of times equal to your Intelligence bonus.<br>
+
 
 * [[Acrobatic]]
 * [[Acute Senses]]
@@ -1409,3 +1413,4 @@
 * [[Weapon High Mastery]]
 * [[Weapon Grand Mastery]]
 * [[Cannibalism]]
+* [[Lucubration]]

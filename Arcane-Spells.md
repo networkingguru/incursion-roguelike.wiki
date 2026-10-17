@@ -332,7 +332,6 @@
 ## Divination FOUR
 
 * [[Detect Magic]]
-* [[Mord's Lucubration]]
 * [[Nemesis Spell]]
 * [[Premonition]]
 * [[Track Monster]]
