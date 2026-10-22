@@ -292,7 +292,7 @@
 * [[Heroism]]
 * [[Polymorph Self]]
 * [[Slow]]
-* [[Water Walking]]
+* [[Water Walking (Spell)]]
 
 
 ## Weavecraft THREE
@@ -513,6 +513,7 @@
 ## Thaumaturgy SIX
 
 * [[Fiendform]]
+* [[Stone to Flesh]]
 * [[Tevlar's Transformation]]
 
 

@@ -1,4 +1,4 @@
-# Water Walking
+# Water Walking (Spell)
 
 <b>Water Walking</b> (Thaumaturgy) \[Water\]<br>
 Level: Druid <b>3</b>, Priest <b>3</b>, Mage <b>3</b>, Water <b>3</b><br>

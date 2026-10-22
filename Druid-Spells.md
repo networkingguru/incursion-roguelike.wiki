@@ -93,7 +93,7 @@
 * [[Prayer]]
 * [[Summon Nature's Ally III]]
 * [[Wall of Ice]]
-* [[Water Walking]]
+* [[Water Walking (Spell)]]
 * [[Waterspout]]
 
 

@@ -81,7 +81,7 @@
 * [[Ring of Blades]]
 * [[Spiritual Fortitude]]
 * [[Sticks to Snakes]]
-* [[Water Walking]]
+* [[Water Walking (Spell)]]
 
 
 ## Level FOUR Divine Spells
