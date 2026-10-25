@@ -18,7 +18,7 @@ Mana: <b>30</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Casting this spell congeals the pure spiritual matter of evil around your body into a suit of black chainmail as smooth as silk. This armour gives you a slashing rating of 7, piercing of 5 and blunt of 3, and is considered to have a +4 magical enchantment. Additionally, whenever anyone strikes you, they are drained of life energy just as if striking a wraith, losing 2d10x50 XP. A Fortitude saving throw negates the drain.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Unholy Blight</b> (Evocation) \[Evil\]<br>
 Level: Evil <b>4</b><br>
-Mana: <b>8</b>. Short duration. Base Success: <b>75%</b>.<br>
+Mana: <b>8</b>. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Calls forth a cloud of greasy malevolance, inflicting 1d8 points of evil damage per two caster levels and sickening (-2 to hit, damage and saving throws) good creatures who fail a Fortitude save for 1d4 rounds.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Fiendform</b> (Thaumaturgy) \[Evil\]<br>
 Level: Mage <b>6</b>, Evil <b>5</b><br>

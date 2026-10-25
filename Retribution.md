@@ -6,7 +6,7 @@
 <b>Retribution Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Gaze Reflection</b> (Abjuration)<br>
 Level: Mage <b>2</b>, Retribution <b>1</b><br>
-Mana: <b>15</b>. Long duration. Base Success: <b>100%</b>.<br>
+Mana: <b>15</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Creates a reflective shield, redirecting any incoming gaze attacks back at the gazer. If both the attacker and the defender both have gaze reflection, the gaze is reflected to the original attacker. The ability of a nymph's beauty to strike a man dead is considered a gaze attack for the purpose of this spell.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Retributive Mirror</b> (Necromancy)<br>
 Level: Retribution <b>2</b><br>
@@ -22,5 +22,5 @@ Mana: <b>35</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Envelops you in a shroud of flames with give you cold resistance (12 + \[caster level / 2\]) and inflicts 1d8+caster level (max 1d8+15) points of fire damage on anyone who attacks you in melee. Your carried equipment is protected as well.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Righteous Might</b> (Thaumaturgy)<br>
 Level: Priest <b>5</b>, Retribution <b>5</b>, Nobility <b>5</b>, Paladin <b>5</b><br>
-Mana: <b>20</b>. <br>
+Mana: <b>45</b>. Persistant. <br>
 &nbsp;&nbsp;Your height immediately doubles and your weight increases by a factor of eight. This increase changes your size category to the next larger one, and you gain a +4 size bonus to strength and a +2 size bonus to constitution. You also gain a bonus to your natural armour rating equal to 3 plus 1 for every 5 caster levels, and a +5 circumstance bonus to the Intimidate skill. When this spell expires, you lose two fatigue points.<br>

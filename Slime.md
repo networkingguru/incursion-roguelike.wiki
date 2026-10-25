@@ -6,7 +6,7 @@
 <b>Slime Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Grease</b> (Arcana)<br>
 Level: Mage <b>1</b>, Slime <b>1</b>, Bard <b>1</b>, Alienist <b>1</b><br>
-Mana: <b>2</b>. Base Success: <b>75%</b>.<br>
+Mana: <b>2</b>. 1 round per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Creates a patch of grease on open ground that can cause foes to slip and fall.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Blur</b> (Illusion) \[Water\]<br>
 Level: Mage <b>2</b>, Slime <b>2</b>, Bard <b>2</b>, Ranger <b>2</b><br>
@@ -18,7 +18,7 @@ Mana: <b>4</b>. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Causes spectral hands to appear around the target's neck, choking him for 1d8 points of damage every turn and lasting a number of turns equal to half your caster level.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Solid Fog</b> (Arcana) \[Air\] \[Water\]<br>
 Level: Druid <b>4</b>, Mage <b>4</b>, Slime <b>4</b>, Bard <b>4</b>, Ranger <b>4</b>, Ranger <b>4</b><br>
-Mana: <b>8</b>. Base Success: <b>90%</b>.<br>
+Mana: <b>8</b>. 1 minute per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Creates a bank of solid fog. Solid fog reduces movement to 15% of normal and deflects all physical missiles.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Conjure Oozes</b> (Weavecraft)<br>
 Level: Slime <b>5</b><br>

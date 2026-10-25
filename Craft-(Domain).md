@@ -22,5 +22,5 @@ Mana: <b>15</b>. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;This spell functions similarly to <b>minor creation</b>, but the restrictions on items which may be created are less severe. The mage can now conjure crafted metal, including swords, armour and other steelworks. She may also create exceptionally rare special materials like adamant, silver, gold or mithril -- but doing so increases the experience cost of the spell based on the specific rare material she chooses to conjure.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Wall of Stone</b> (Arcana) \[Earth\]<br>
 Level: Druid <b>5</b>, Priest <b>5</b>, Mage <b>5</b>, Craft <b>5</b><br>
-Mana: <b>10</b>. Long duration. Base Success: <b>90%</b>.<br>
+Mana: <b>10</b>. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Conjures a solid stone wall, displacing any creatures in its path and blocking further passage.<br>

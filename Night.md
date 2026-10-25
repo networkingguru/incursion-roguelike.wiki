@@ -6,8 +6,8 @@
 <b>Night Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Sleep</b> (Enchantment/Thaumaturgy) \[Mind-Affecting\]<br>
 Level: Mage <b>1</b>, Night <b>1</b>, Bard <b>1</b>, Ranger <b>1</b>, Assassin <b>1</b><br>
-Will negates. Mana: <b>3</b>. Long duration. Base Success: <b>75%</b>.<br>
-&nbsp;&nbsp;Causes creatures whose levels are half your own or less within a 20 foot (2 square) radius globe to fall into slumber until woken or attacked; creatures with two or fewer Hit Dice are affected regardless of their level.<br>
+Will negates. Mana: <b>3</b>. 1 minute per level. Base Success: <b>75%</b>.<br>
+&nbsp;&nbsp;Causes creatures whose levels are half your own or less within a 20 foot (2 square) radius globe to fall into slumber for 1 minute per caster level, or until woken or attacked; creatures with two or fewer Hit Dice are affected regardless of their level.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Globe of Shadow</b> (Evocation) \[Darkness\]<br>
 Level: Priest <b>2</b>, Mage <b>2</b>, Night <b>2</b>, Bard <b>2</b>, Assassin <b>2</b>, Twilight Huntsman <b>2</b><br>
 Mana: <b>15</b>. Persistant. Base Success: <b>100%</b>.<br>

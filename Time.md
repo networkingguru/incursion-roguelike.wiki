@@ -10,7 +10,7 @@ Mana: <b>2</b>. Extended duration. Base Success: <b>95%</b>.<br>
 &nbsp;&nbsp;By discerning the most numeralogically perfect moment in which to perform a given action, you are able to gain a +4 circumstance bonus to the next skill roll you make.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Slow</b> (Thaumaturgy)<br>
 Level: Mage <b>3</b>, Time <b>2</b>, Bard <b>3</b><br>
-Will negates. Mana: <b>7</b>. Base Success: <b>90%</b>.<br>
+Will negates. Mana: <b>7</b>. 1 round per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Slows the motion of all creatures in a 30 foot (3 square) radius globe at the time the spell is cast, causing them to suffer a -50% attack speed and movement rate, and a -2 circumstance penalty to defense. Alternatively, cancels haste.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Premonition</b> (Divination)<br>
 Level: Mage <b>4</b>, Time <b>3</b>, Luck <b>4</b>, Bard <b>4</b>, Ranger <b>4</b>, Alienist <b>4</b>, Assassin <b>4</b><br>

@@ -6,7 +6,7 @@
 <b>Beauty Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Charm Person</b> (Enchantment) \[Mind-Affecting\]<br>
 Level: Mage <b>1</b>, Beauty <b>1</b>, Bard <b>1</b>, Twilight Huntsman <b>1</b><br>
-Will negates. Mana: <b>3</b>. Long duration. Base Success: <b>75%</b>.<br>
+Will negates. Mana: <b>3</b>. 1 hour per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Improves a hostile, sapient humanoid's temperment towards you, such that it ceases attacking and becomes a neutral creature.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Enthrall</b> (Enchantment) \[Sound-Based\] \[Mind-Affecting\]<br>
 Level: Priest <b>2</b>, Nobility <b>2</b>, Beauty <b>2</b>, Bard <b>2</b>, Enchanter <b>2</b>, Twilight Huntsman <b>1</b><br>
@@ -18,7 +18,7 @@ Mana: <b>7</b>. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Casting this spell allows the wizard to weave a post-hypnotic suggestion into normal speech, leading others into doing what she wants imperceptably. In game terms, the dwenomer gives the mage a +10 magic bonus to her next single Diplomacy check, unless the target is immune to Enchantment magic, in which case the spell has no effect. Though there is no saving throw, if the target has a bonus to save versus Enchantment spells, that is applied as a penalty against the bonus given, to a minimum of 0. The Diplomacy check must be made shortly after casting the spell for it to be effective.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Charm Monster</b> (Enchantment) \[Mind-Affecting\]<br>
 Level: Mage <b>4</b>, Beauty <b>4</b>, Bard <b>3</b><br>
-Will negates. Mana: <b>9</b>. Long duration. Base Success: <b>75%</b>.<br>
+Will negates. Mana: <b>9</b>. Persistant. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Improves a hostile, sapient creature's temperment towards you, such that it ceases attacking and becomes a neutral creature.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Music of the Spheres</b> (Evocation)<br>
 Level: Beauty <b>5</b>, Twilight Huntsman <b>4</b><br>

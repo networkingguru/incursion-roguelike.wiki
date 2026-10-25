@@ -19,7 +19,7 @@ Mana: <b>17</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Casting this spell, you greatly enhance your proficiency via magically revealed knowledge. You select any one skill that you have as an affinity skill, and you gain a magic bonus to that skill equal to the number of ranks invested into the skill. This bonus caps at +5, or +10 for specialist Diviners.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Clairvoyance</b> (Divination)<br>
 Level: Mage <b>3</b>, Knowledge <b>4</b>, Bard <b>3</b>, Ranger <b>4</b>, Assassin <b>3</b><br>
-Mana: <b>15</b>. Base Success: <b>95%</b>.<br>
+Mana: <b>15</b>. 1 minute per level. Base Success: <b>95%</b>.<br>
 &nbsp;&nbsp;Allows the caster to scry around the nearby area.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Wizard Sight</b> (Divination)<br>
 Level: Mage <b>5</b>, Mysticism <b>5</b>, Knowledge <b>5</b>, Bard <b>5</b>, Ranger <b>5</b>, Assassin <b>5</b><br>

@@ -10,11 +10,11 @@ Mana: <b>5</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Enhances one living creature's natural attacks, giving it a +1 to hit and damage at 1st level, increasing by +1 for every four levels thereafter. Such natural attacks count at magical +1 weapons, increasing by +1 every four levels.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Hold Beast</b> (Enchantment)<br>
 Level: Druid <b>2</b>, Animal <b>2</b>, Ranger <b>2</b><br>
-Fortitude negates. Mana: <b>4</b>. Base Success: <b>75%</b>.<br>
+Fortitude negates. Mana: <b>4</b>. 1 round per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Paralyzes one chosen beast, provided they fail a Fortitude save.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Dominate Animal</b> (Enchantment) \[Mind-Affecting\]<br>
 Level: Druid <b>3</b>, Animal <b>3</b>, Ranger <b>3</b><br>
-Will negates. Mana: <b>5</b>. Long duration. Base Success: <b>90%</b>.<br>
+Will negates. Mana: <b>5</b>. 1 round per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Causes a single true animal (not a beast or monster) to follow you, fight and even die at your behalf.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Commune With Nature</b> (Divination)<br>
 Level: Druid <b>5</b>, Animal <b>4</b>, Ranger <b>5</b><br>

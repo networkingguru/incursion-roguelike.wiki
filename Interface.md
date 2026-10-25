@@ -93,7 +93,7 @@
 &nbsp;&nbsp;Character generation options determine how an Incursion character is generated, covering the rolling of Attributes and certain defaults such as gender. Character generation options are specific to a certain character and cannot be changed in gameplay -- they must be set before the character is created and are thereafter fixed. As such, this category also includes some switches that affect gameplay after character creation, but should not be changed once the game has been begun.<br>
 
 <b>Beginner's Kit</b><br>
-&nbsp;&nbsp;This option allows you to begin play which some extra items designed to make the game easier for people still learning its intricacies. The kit includes Potions of Remove Curse, Cure Disease and Mana, and a Wand of Identify. Turning on this switch places the game in Explore Mode.<br>
+&nbsp;&nbsp;This option gives you extra supplies to make the game easier while you learn it. You start with a share of the necessities that Roark's store always stocks: potions, scrolls of identify, food, torches if you cannot see in the dark, and a climbing rig if you have ranks in Climb. Turning on this switch places the game in Explore Mode.<br>
 
 <b>Initial Rolling Method</b><br>
 &nbsp;&nbsp;This option determines which method is used initially to generate your starting attribute scores, out of the following choices:<br>

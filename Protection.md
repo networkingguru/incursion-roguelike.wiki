@@ -15,7 +15,7 @@ Mana: <b>10</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Creates a shield-shaped force construct that hovers nearby you, granting you a +5 defense class bonus versus physical attacks that you are aware of, so long as you are not being flanked, and rendering you immune to Magic Missiles. This bonus persists even during a spellcasting timeout.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Endure the Elements</b> (Abjuration)<br>
 Level: Druid <b>4</b>, Mage <b>4</b>, Protection <b>3</b>, Bard <b>4</b>, Ranger <b>2</b><br>
-Mana: <b>10</b>. Long duration. Base Success: <b>100%</b>.<br>
+Mana: <b>10</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;Grants the target resistance equal to 3 plus 1 per 2 caster levels against Fire, Cold, Lightning, Acid and Sound. The target's carried equipment is protected as well.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Spell Immunity</b> (Abjuration)<br>
 Level: Priest <b>4</b>, Protection <b>4</b>, Abjurer <b>4</b><br>

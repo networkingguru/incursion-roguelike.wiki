@@ -6,11 +6,11 @@
 <b>Air Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Wall of Fog</b> (Arcana) \[Air\] \[Water\]<br>
 Level: Druid <b>1</b>, Mage <b>1</b>, Weather <b>1</b>, Air <b>1</b><br>
-Mana: <b>1</b>. Long duration. Base Success: <b>90%</b>.<br>
+Mana: <b>1</b>. 1 minute per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Conjures a curtain of fog useful for, among other things, blocking spellcasters and archers' lines of sight. Characters with true sight or Nature Sense can see through fog clearly, and anyone can see creatures within one square of the fog on either side.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Wind Wall</b> (Arcana) \[Air\]<br>
 Level: Druid <b>2</b>, Priest <b>2</b>, Mage <b>2</b>, Air <b>2</b>, Bard <b>3</b>, Ranger <b>1</b>, Ranger <b>2</b><br>
-Mana: <b>3</b>. Long duration. Base Success: <b>90%</b>.<br>
+Mana: <b>3</b>. 1 round per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Creates a vertical curtain of wind that deflects all arrows, bolts and throws weapons weighing less than three pounds crossing its area.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Gaseous Form</b> (Thaumaturgy)<br>
 <b>&nbsp;\* \* \* NOT IMPLEMENTED YET \* \* \*</b> \[Air\]<br>

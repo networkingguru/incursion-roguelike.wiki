@@ -10,7 +10,7 @@ Mana: <b>2</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;This spell protects the caster from having her property stolen, making her preternaturally alert and perceptive with regard to pickpockets -- in game terms, granting her a +4 bonus to saving throws against theft.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Hold Person</b> (Enchantment) \[Mind-Affecting\]<br>
 Level: Priest <b>3</b>, Mage <b>3</b>, Law <b>2</b>, Domination <b>3</b>, Bard <b>2</b>, Twilight Huntsman <b>3</b><br>
-Will negates. Mana: <b>6</b>. Base Success: <b>75%</b>.<br>
+Will negates. Mana: <b>6</b>. 1 round per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Paralyzes one chosen humanoid, provided they fail a Will saving throw.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Iron Sword</b> (Theurgy)<br>
 Level: Law <b>3</b><br>
@@ -19,8 +19,8 @@ Mana: <b>25</b>. Persistant. Base Success: <b>100%</b>.<br>
 &nbsp;&nbsp;&nbsp;When a priest casts this spell, she gains several related benefits. When she wields a silver weapon, the material bonus against lycanthropes and devils increases from +2/+2 to +5/+5; she gains a similar benefit from using wrought iron against elves and demons, raising the bonus damage from +2d6 to +5d6. A thrown flask of holy water does 7d6 points of damage rather than 3d6. If she makes the Knowledge (Theology) check to incorporate opposing elements into a Banishment spell, the save DC increases by +5 instead of +2.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Order's Wrath</b> (Evocation) \[Lawful\]<br>
 Level: Law <b>4</b><br>
-Mana: <b>8</b>. Short duration. Base Success: <b>75%</b>.<br>
-&nbsp;&nbsp;Calls a matrix of aligned energies to strike against chaos, inflicting 1d8 points of lawful damage per two caster levels and stunning chaotic creatures who fail a Fortitude save for 1d4 rounds.<br>
+Mana: <b>8</b>. 1 round duration. Base Success: <b>75%</b>.<br>
+&nbsp;&nbsp;Calls a matrix of aligned energies to strike against chaos, inflicting 1d8 points of lawful damage per two caster levels and stunning chaotic creatures who fail a Fortitude save for 1 round.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Mark of Justice</b> (Enchantment) \[Lawful\]<br>
 Level: Law <b>5</b><br>
 Mana: <b>10</b>. <br>

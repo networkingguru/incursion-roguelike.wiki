@@ -6,7 +6,7 @@
 <b>Weather Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Wall of Fog</b> (Arcana) \[Air\] \[Water\]<br>
 Level: Druid <b>1</b>, Mage <b>1</b>, Weather <b>1</b>, Air <b>1</b><br>
-Mana: <b>1</b>. Long duration. Base Success: <b>90%</b>.<br>
+Mana: <b>1</b>. 1 minute per level. Base Success: <b>90%</b>.<br>
 &nbsp;&nbsp;Conjures a curtain of fog useful for, among other things, blocking spellcasters and archers' lines of sight. Characters with true sight or Nature Sense can see through fog clearly, and anyone can see creatures within one square of the fog on either side.<br>
 &nbsp;&nbsp;<b>2</b>: <b>Gust of Wind</b> (Evocation) \[Air\]<br>
 Level: Druid <b>2</b>, Mage <b>2</b>, Weather <b>2</b>, Bard <b>2</b><br>

@@ -14,7 +14,7 @@ Mana: <b>1</b>. Long duration. Base Success: <b>95%</b>.<br>
 &nbsp;&nbsp;Creates balls of magical fire that inflicts 1d6 points of damage, plus 1 point per level (max +5). One ball is created per caster level.<br>
 &nbsp;&nbsp;<b>3</b>: <b>Flaming Sphere</b> (Evocation) \[Fire\]<br>
 Level: Druid <b>2</b>, Mage <b>2</b>, Fire <b>3</b><br>
-Mana: <b>4</b>. Long duration. Base Success: <b>75%</b>.<br>
+Mana: <b>4</b>. 1 round per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;Conjures a boulder-sized globe of fire that rolls around and burns your enemies (approximate CR 3).<br>
 &nbsp;&nbsp;<b>4</b>: <b>Wall of Fire</b> (Evocation) \[Fire\]<br>
 Level: Druid <b>4</b>, Mage <b>4</b>, Fire <b>4</b>, Blackguard <b>4</b><br>
