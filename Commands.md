@@ -11,7 +11,8 @@
 &nbsp;&nbsp;This command is used to trigger the effects of wands or staves, and otherwise functions identically to the Activate ('a') command.<br>
 
 &nbsp;<b>Combat Options ('c')</b>  <br>
-&nbsp;&nbsp;The Combat Options command brings up a menu listing a variety of special maneuvers and combat choices available to your character, such as performing a Great Blow, Fighting Defensively, Sprinting or making a Called Shot.<br>
+&nbsp;&nbsp;The Combat Options command brings up a menu listing a variety of special maneuvers and combat choices available to your character, such as performing a Great Blow, Fighting Defensively, Sprinting or making a Called Shot. <br>
+&nbsp;&nbsp;One option, Avert Eyes, makes you look away from your foes. Gaze attacks against you then fail half the time, but you cannot always see what you strike: about one attack in four misses, or one in eight with the Blind-Fight feat. You keep averting your eyes until you stop with the Cancel Active Power ('x') command.<br>
 
 &nbsp;<b>Display Character Sheet ('d')</b>  <br>
 &nbsp;&nbsp;Takes you to the character sheet screen, where you can examine your character's traits in more detail than the main game screen lists. The character sheet displays breakdowns of your statistics, showing the different types of modifiers which stack to form each value, as well as listing all your feats and special abilities. <br>
@@ -78,7 +79,8 @@
 &nbsp;&nbsp;If you are not in wizard mode, this command brings up a prompt offering you the option of entering wizard mode. If you are, it brings up a menu allowing you to influence the behaviour of the game on a direct level -- viewing creatures stats, identifying items automatically, creating game objects and even viewing dumps of the assembly code the script engine runs. Wizard mode can be used to debug the game or new resources you have added to it, to experiment and learn about the functions of various monsters or items, or to add 'handicaps' such as superior magic items to make the game easier for less skilled players.<br>
 
 &nbsp;<b>Cancel Active Power ('x')</b>  <br>
-&nbsp;&nbsp;This command allows you to turn off any standing power, spell, item effect or ability on your character that you can stop at will. Most spells have a set duration and can't be shut off, but a few can. Use this command to get your Druid to shapeshift back to his natural form, your bard to stop singing or your psionicist to turn off one of his active powers.<br>
+&nbsp;&nbsp;This command allows you to turn off any standing power, spell, item effect or ability on your character that you can stop at will. Most spells have a set duration and can't be shut off, but a few can. Use this command to get your Druid to shapeshift back to his natural form, your bard to stop singing or your psionicist to turn off one of his active powers. <br>
+&nbsp;&nbsp;The menu lists only what you can stop at that moment. It can include concentration on a spell, a spell or field you created that allows cancelling, mining, tumbling, sprinting, hiding, singing, raging, a charge or automatic charging, fighting defensively, Flurry of Blows, Flawless Dodge, a disguise, riding a mount, averted or closed eyes, and a polymorph you caused yourself. It cannot end a polymorph caused by a curse, such as a cursed Ring of Polymorphing.<br>
 
 &nbsp;<b>'Yuse' an Item ('y')</b>  <br>
 &nbsp;&nbsp;This command allows you to access the nonstandard functions of an item in your inventory. It can be used to apply a mundane item such as using rope to climb down a chasm or filling your lantern with oil, or to perform an unusual secondary action with a magical item -- breaking a wand, pouring a potion over another object, dipping an item in a fountain you are standing over, and many other applications.<br>

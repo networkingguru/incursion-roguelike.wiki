@@ -455,6 +455,9 @@
 <b>Prerequisite:</b> CHA &gt;= 13, Battlefield Inspiration, Alluring, Perform &gt;= +10.<br>
 <b>Benefit:</b> You have mastered the Dance of Tukima, an exotic style of fighting that blends swordplay with dancing to beguile and disorient foes. You must be in light armour and lightly encumbered to use the Dance of Tukima; doing so costs 1 fatigue and lasts a number of rounds equal to twice your Athletics rating. While dancing, you add your Charisma bonus to attack rolls, and half of your Perform skill rating to damage, provided that you are wielding a Light piercing or slashing weapon (or weapons).<br>
 
+<b>Dash</b> \[Bestial\]<br>
+<b>Benefit:</b> You move 15% faster while you wear light armor or none and carry a light load.<br>
+
 <b>Deceiver</b> <br>
 <b>Benefit:</b> You have a natural flair for deception, and gain a +3 feat bonus to Bluff, Disguise and Illusioncraft.<br>
 
@@ -621,6 +624,9 @@
 
 <b>Graceful</b> <br>
 <b>Benefit:</b> You're naturally lithe and graceful, and gain a +3 feat bonus to your Balance, Escape Artist and Swim skill ratings.<br>
+
+<b>Great Blow</b> \[Bestial\]<br>
+<b>Benefit:</b> You sometimes strike a great blow in melee. You execute a titanically powerful blow, doubling your Strength modifier to damage, granting a +2 bonus to both the attack roll and damage, and lowering your threat range by 3 -- but it takes 1 1/2 times as long as a normal attack, costs two Fatigue points and leaves you off-balance and Exposed for a full round.<br>
 
 <b>Great Cleave</b> \[Warrior\]<br>
 <b>Prerequisite:</b> Cleave, Melee BAB &gt;= 3.<br>
@@ -900,6 +906,9 @@
 <b>Partial Evasion</b> \[Warrior\]<br>
 <b>Prerequisite:</b> Dodge, DEX &gt;= 13.<br>
 <b>Benefit:</b> When you make a successful Reflex saving throw against a damaging area effect, you take 1/3 (instead of 1/2) of the normal damage.<br>
+
+<b>Persuasive</b> \[Bestial\] <br>
+<b>Benefit:</b> You get a +2 bonus on Bluff and Intimidate checks.<br>
 
 <b>Physician</b> <br>
 <b>Benefit:</b> You've completed formal training with the Physician's Guild of Theyra, and as a result have acquired a +3 feat bonus to Alchemy and Heal.<br>
@@ -1234,6 +1243,7 @@
 * [[Control Spell]]
 * [[Coordinated Tactics]]
 * [[Dance of Tukima]]
+* [[Dash]]
 * [[Deceiver]]
 * [[Defensive Shot]]
 * [[Defensive Spell]]
@@ -1273,6 +1283,7 @@
 * [[Fortify Spell]]
 * [[Freeze the Lifeblood]]
 * [[Graceful]]
+* [[Great Blow]]
 * [[Great Cleave]]
 * [[Great Fortitude]]
 * [[Great Throw]]
@@ -1340,6 +1351,7 @@
 * [[Pain Tolerance]]
 * [[Pain Touch (Feat)]]
 * [[Partial Evasion]]
+* [[Persuasive]]
 * [[Physician]]
 * [[Point-Blank Shot]]
 * [[Pounce]]

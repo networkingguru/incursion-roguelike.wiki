@@ -1,7 +1,7 @@
 # Strength
 
 <b>STRENGTH</b><br>
-<b>Granted Power:</b> You gain a sacred bonus to your Strength every five priest levels. Additionally, at the cost of four fatigue points, you can gain a sacred bonus to your strength equal to your full priest level that lasts for one single turn.<br>
+<b>Granted Power:</b> You gain a sacred bonus of +1 to your Strength at 1st priest level and every five priest levels after. Additionally, at the cost of four fatigue points, you can gain a sacred bonus to your Strength for one turn: +1 at 1st priest level, and +1 more every four priest levels after.<br>
 <b>Offered By:</b> Asherath, Ekliazeh, Khasrach, Zurvash.<br>
 <b>Strength Domain Spells:</b><br>
 &nbsp;&nbsp;<b>1</b>: <b>Enlarge</b> (Thaumaturgy)<br>

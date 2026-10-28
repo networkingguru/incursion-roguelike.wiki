@@ -1,6 +1,6 @@
 # Seneschal
 
-<b>(NOT IMPLEMENTED!) (Passive) INT</b><br>
+<b>(Passive) INT</b><br>
 <b>&nbsp;&nbsp;Possessed By:</b> Some Humans, Paladins, Priests, Warriors, Loremasters.<br>
 <b>&nbsp;&nbsp;Effects:</b>&nbsp;&nbsp;The Seneschal skill has the following uses:<br>
 &nbsp;&nbsp;&nbsp;<b>\* Steward of Followers (Passive):</b> Intelligent creatures who follow you grow stronger through their own fighting. Each follower keeps a tally of the foes it slays itself; a foe near the follower's own strength counts fully, a much weaker one counts for very little. When the tally is large enough, the follower advances one rank, from skilled through experienced, veteran, elite, master and paragon to legendary, gaining hit points, accuracy, speed and every attribute. No follower can advance to a challenge rating above your Seneschal rating, and an advance must also fit the strength of the party you can lead. A follower that cannot yet advance keeps its tally, and advances when it next kills or when you next gain a level. Animals, mindless creatures, dragons and followers bound by magic never advance this way.<br>
