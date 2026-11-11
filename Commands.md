@@ -100,8 +100,8 @@
 &nbsp;&nbsp;This command causes your character to wait for 30 phases, allowing monsters and allies to act or catch up.<br>
 
 &nbsp;<b>Swap Weapons ('-')</b> <br>
-&nbsp;&nbsp;This command allows you to toggle your character between wielding your default ranged weapon and your default melee weapon (along with your default offhand weapon or shield, if any). You can set your default weapons using the Inventory Manager. <br>
-&nbsp;&nbsp;Note that using the swap weapons command has a lower timecost than performing these actions manually using the Inventory Manager. If you have the feat Quick Draw, it takes you 10 segments to swap weapons; otherwise, it takes 30 segments.<br>
+&nbsp;&nbsp;This command changes your weapons to your next weapon set. You have up to four sets: ranged, reach, melee and short. The command takes them in that order and skips any set you have not set up. When an enemy you know of is within reach, it skips any set that cannot hit the nearest such enemy. When you are grappled or engulfed, it skips any set you cannot use in a grapple. Putting away a weapon provokes an attack of opportunity. You set up your weapon sets in the Inventory Manager. To change to one specific set, use Switch Weapon Sets in the combat options menu ('C'). <br>
+&nbsp;&nbsp;Swapping with this command takes less time than doing the same thing in the Inventory Manager. A swap takes 30 segments, or less with a high Dexterity. With the Quick Draw feat, it takes a quarter of that time.<br>
 
 &nbsp;<b>Fire Ranged Weapon (\[SHIFT\] + \[CURSOR KEY\])</b> <br>
 &nbsp;&nbsp;This shortcut for the 'f' command allows you to fire your default missile in a direction of your choice with a single keystroke. You can set your default weapons using the Inventory Manager.<br>
