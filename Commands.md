@@ -19,7 +19,7 @@
 &nbsp;&nbsp;There are options at the bottom of the character sheet screen for developing your character. When you have enough Experience to level up, you do so from here. The character sheet screen also allows you to learn spells and select similar options.<br>
 
 &nbsp;<b>Eat Something ('e')</b>  <br>
-&nbsp;&nbsp;This command allows you to eat any object in your inventory that is edible to you in your current form, as chosen from the menu it presents listing such items. Note that eating takes time, and thus it isn't wise to do during combat.<br>
+&nbsp;&nbsp;This command allows you to eat any object in your inventory that is edible to you in your current form, as chosen from the menu it presents listing such items. Note that eating takes time, and thus it isn't wise to do during combat. Finishing a food item restores some fatigue, unless you started it while satiated. Vomiting costs one fatigue.<br>
 
 &nbsp;<b>Fire Ranged Weapon ('f')</b>  <br>
 &nbsp;&nbsp;Uses the most easily accessible ranged weapon that you have to attack in a direction that you select. The weapon used is the one that is currently in the inventory slot closest to the top on the inventory screen. In the case of archery, you must wield the ranged weapon (bow or crossbow) in your hands before you can use it to fire arrows or bolts.<br>
