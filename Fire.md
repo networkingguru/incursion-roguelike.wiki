@@ -19,7 +19,7 @@ Mana: <b>4</b>. 1 round per level. Base Success: <b>75%</b>.<br>
 &nbsp;&nbsp;<b>4</b>: <b>Wall of Fire</b> (Evocation) \[Fire\]<br>
 Level: Druid <b>4</b>, Mage <b>4</b>, Fire <b>4</b>, Blackguard <b>4</b><br>
 Mana: <b>8</b>. Long duration. Requires concentration; lasts 1 round per caster level after concentration ends. Base Success: <b>90%</b>.<br>
-&nbsp;&nbsp;Creates a curtain of violet flames which causes (2d6 + caster level) points of fire damage to any creature which passes through it.<br>
+&nbsp;&nbsp;Creates a curtain of red flames which causes (2d6 + caster level) points of fire damage to any creature which passes through it.<br>
 &nbsp;&nbsp;<b>5</b>: <b>Flame Strike</b> (Evocation) \[Fire\]<br>
 Level: Druid <b>5</b>, Priest <b>5</b>, War <b>5</b>, Fire <b>5</b><br>
 Reflex partial. Mana: <b>15</b>. No bonus damage. Base Success: <b>75%</b>.<br>

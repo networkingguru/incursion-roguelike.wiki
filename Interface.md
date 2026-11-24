@@ -373,6 +373,9 @@ When this option is active, the contents of containers are listed in the invento
 <b>Illumination Intensity</b><br>
 &nbsp;&nbsp;This option sets how bright the finished picture looks. It scales every color on the map by the same amount, so one light never grows brighter relative to another and no color shifts its hue. Raising it cannot wash the screen out: a surface already at full brightness has nowhere left to go and is left where it is, while everything dimmer comes up to meet it. It is a change to the display alone and moves no rule of the game. In particular, it does not light the dark: a square too dim to see is still too dim to see at 'Brightest', and a square bright enough to give away a hiding character still gives you away at 'Darkest'.<br>
 
+<b>Aura Circles</b><br>
+&nbsp;&nbsp;Some spells, abilities and creatures surround an area with an aura that changes what happens inside it. This option draws a thin circle in the aura's color around each aura you can see, with a faint tint inside it. The circle gives no light: a dark square inside an aura stays dark. 'Hide' removes the circles and changes nothing else. The text-only display never draws them.<br>
+
 <b>TACTICS AND COMBAT OPTIONS</b><br>
 &nbsp;&nbsp;The Tactics and Combat options serve to automate certain choices made automatically by Incursion of behalf of your character with regards to the game's combat rules, such as how you prefer to make attacks of opportunity or use counterspells. Tactics and Combat options are saved with a specific character and set to system defaults when a new character is created, because the way these options are set usually depends on how the player chose to build her character.<br>
 
