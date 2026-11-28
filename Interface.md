@@ -339,7 +339,7 @@ When this option is active, the contents of containers are listed in the invento
 <b>Animation Behaviour</b><br>
 &nbsp;&nbsp;Certain situations (a fireball spell, ranged attacks, etc.) have an animation effect associated with them. This option determines how that effect will be displayed:<br>
 &nbsp;&nbsp;Normal: All animations are displayed with their normal timing.<br>
-&nbsp;&nbsp;Fast: All animations are sped up to occur within 1/4 of their normal duration.<br>
+&nbsp;&nbsp;Fast: Animations play as fast as your screen can show every frame. Most look the same as at Normal; those with long pauses finish sooner.<br>
 &nbsp;&nbsp;None: No animations are shown. This may make it difficult to tell the areas of effect of spells and where arrows landed, but it will make the game run faster in regions where many ranged attack or spells are being thrown at once.<br>
 &nbsp;&nbsp;Player: Only animations for the player's attacks and actions are shown. Monsters' missiles and spells are not animated.<br>
 
