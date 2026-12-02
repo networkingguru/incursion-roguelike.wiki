@@ -158,7 +158,7 @@ This option causes the game to not count the actions of your allies against your
 <b>Natural Weapon Speed</b><br>
 &nbsp;&nbsp;This option changes a rule of the original game, and is a deliberate balance change rather than a bug fix.<br>
 &nbsp;&nbsp;Every weapon in Incursion carries a speed rating, and unarmed and natural attacks carry none. A monk therefore punches at 100% speed while the nunchaku in his pack strike at 160%, and a lizardfolk's claws are slower than the dagger she could hold in the same hand.<br>
-&nbsp;&nbsp;Set to FLOORED, any creature that can hold a weapon attacks with its fists, claws and bite at no less than 175% speed, which matches the fastest weapon in the game. The reasoning is physical: adding the mass of a weapon to a limb cannot make that limb move faster, so an empty hand sets the upper bound. Creatures that cannot hold weapons, such as dragons and oozes, are untouched and keep the individual speeds their entries already specify.<br>
+&nbsp;&nbsp;Set to FLOORED, any creature that can hold a weapon attacks with its fists, claws and bite at a base speed of 175%, which matches the fastest weapon in the game. Speed bonuses, such as Lightning Fists and Flurry of Blows, add to that base. The reasoning is physical: adding the mass of a weapon to a limb cannot make that limb move faster, so an empty hand sets the upper bound. Creatures that cannot hold weapons, such as dragons and oozes, are untouched and keep the individual speeds their entries already specify.<br>
 &nbsp;&nbsp;Set to ORIGINAL, the game behaves as it always has.<br>
 
 <b>INPUT OPTIONS</b><br>
